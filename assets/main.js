@@ -7,7 +7,7 @@
    While it's empty, the form only pretends to submit (handy for
    local previews) and logs the details to the console.
 ------------------------------------------------------------------- */
-const WAITLIST_ENDPOINT = "";
+const WAITLIST_ENDPOINT = "https://formspree.io/f/mbgygywp";
 
 (function () {
   "use strict";
@@ -69,6 +69,7 @@ const WAITLIST_ENDPOINT = "";
 
       var data = new FormData(form);
       data.delete("company_website");
+      data.append("_subject", "New ToDoDrive waitlist sign-up");
 
       button.disabled = true;
       button.textContent = "Adding you…";

@@ -21,8 +21,8 @@ assets/
 
 ## Before you go live
 
-1. **Connect the waitlist form.** Open `assets/main.js` and set `WAITLIST_ENDPOINT` to your provider's form URL (Formspree, Buttondown, MailerLite, Kit, etc.). The form POSTs `email` and `source` (`hero` or `footer`) as form data. Until it's set, the form only pretends to submit and logs to the console.
-2. **Name your email provider** in `privacy.html` under "Where it's kept", once you've chosen one.
+1. **Waitlist form.** Connected to Formspree (`https://formspree.io/f/mbgygywp`, set as `WAITLIST_ENDPOINT` in `assets/main.js`). Each sign-up sends `email`, `source` (the page: `home`, `hero`, `pricing`, `faq` or `notify`) and an email subject line. Sign-ups appear in the Formspree dashboard and are emailed to the form's owner. Set `WAITLIST_ENDPOINT` to `""` to switch the form back to preview mode, where nothing is sent.
+2. **Formspree in the privacy page:** `privacy.html` names Formspree and says data may be stored in the US. Check that matches your Formspree account.
 3. **Check the copy you're committing to:** planned prices, "We plan to offer a free trial on every plan", and the FAQ answer about Pipedrive plan requirements.
 4. If you add analytics later, update the privacy page. It currently says there are no trackers or cookies.
 

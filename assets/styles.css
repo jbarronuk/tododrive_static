@@ -306,3 +306,4 @@ h3 { font-size: 20px; line-height: 1.3; font-weight: 500; letter-spacing: -0.01e
 .notify-aside p { margin-top: 12px; color: var(--muted); }
 .small { font-size: 14px; }
 .band-top .page-title { max-width: 22ch; }
+.hero-sub { margin-top: 20px; font-size: clamp(19px, 1.7vw, 22px); line-height: 1.45; color: var(--muted); max-width: 30ch; }

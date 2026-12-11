@@ -1,1 +1,190 @@
-TODO Drive
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ToDoDrive: Pipedrive activities in Microsoft To Do</title>
+  <meta name="description" content="ToDoDrive keeps your Pipedrive activities and Microsoft To Do tasks in step. Tick a call off on your phone and it's done in Pipedrive too. Coming soon.">
+  <link rel="canonical" href="https://tododrive.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tododrive.com/">
+  <meta property="og:title" content="ToDoDrive: Pipedrive activities in Microsoft To Do">
+  <meta property="og:description" content="ToDoDrive keeps your Pipedrive activities and Microsoft To Do tasks in step. Tick a call off on your phone and it's done in Pipedrive too. Coming soon.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/hanken-grotesk-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="/" aria-label="ToDoDrive home">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="1" y="1" width="30" height="30" rx="9" fill="currentColor"/>
+          <path d="M9.5 16.5l4.2 4.2L23 11.4" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        ToDoDrive
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/" aria-current="page">How it works</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/faq">Questions</a>
+        <a class="btn btn-small" href="/notify">Get notified</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="status"><span class="status-dot" aria-hidden="true"></span>Not open yet. We're putting the finishing touches on it.</p>
+          <h1 class="display">
+            <span class="ink">Your Pipedrive activities, in Microsoft&nbsp;To&nbsp;Do.</span>
+            <span class="soft">Tick off a call on your phone and it's done in Pipedrive&nbsp;too.</span>
+          </h1>
+
+          <form class="notify-form" data-waitlist novalidate>
+            <label class="visually-hidden" for="hero-email">Work email</label>
+            <input id="hero-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required>
+            <input class="hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="hidden" name="source" value="hero">
+            <button class="btn" type="submit">Get notified</button>
+            <p class="form-note" data-form-message aria-live="polite">One email when we launch. Nothing else.</p>
+          </form>
+        </div>
+
+        <!-- Interactive demo: the one loud thing on the page -->
+        <figure class="demo" aria-labelledby="demo-caption">
+          <div class="demo-panes">
+            <div class="pane pane-pd" data-side="pipedrive">
+              <div class="pane-bar">
+                <span class="pane-app">Pipedrive</span>
+                <span class="pane-view">This week</span>
+              </div>
+              <ul class="rows" role="list"></ul>
+            </div>
+
+            <div class="bridge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 9h13l-3.5-3.5M20 15H7l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+
+            <div class="pane pane-td" data-side="todo">
+              <div class="pane-bar">
+                <span class="pane-app">Microsoft To Do</span>
+                <span class="pane-view">Sales follow-ups</span>
+              </div>
+              <ul class="rows" role="list"></ul>
+            </div>
+          </div>
+          <figcaption id="demo-caption" class="demo-caption">
+            <span data-demo-status aria-live="polite">Try it: tick something on either side.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- What gets carried across -->
+    <section class="band">
+      <div class="wrap split">
+        <div class="split-intro">
+          <h2>The details come across, not just the title.</h2>
+          <p>A to-do that just says “Call Sarah” isn't much use when you're standing outside the client's office. ToDoDrive brings the due date, the priority and your notes with it, so the task in To Do is something you can actually work from.</p>
+        </div>
+
+        <table class="mapping">
+          <caption class="visually-hidden">How Pipedrive activity fields map to Microsoft To Do task fields</caption>
+          <thead>
+            <tr><th scope="col">In Pipedrive</th><th scope="col"><span class="visually-hidden">becomes</span></th><th scope="col">In To Do</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Activity subject</td><td class="via" aria-hidden="true"></td><td>Task title</td></tr>
+            <tr><td>Due date and time</td><td class="via" aria-hidden="true"></td><td>Due date and reminder</td></tr>
+            <tr><td>Priority</td><td class="via" aria-hidden="true"></td><td>Marked as important</td></tr>
+            <tr><td>Note</td><td class="via" aria-hidden="true"></td><td>Task notes</td></tr>
+            <tr><td>Marked as done</td><td class="via" aria-hidden="true"></td><td>Completed</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Direction + activity types -->
+    <section class="section">
+      <div class="wrap">
+        <h2 class="section-title">You decide how it flows.</h2>
+
+        <div class="directions" role="list">
+          <div class="direction" role="listitem">
+            <div class="flow"><span>Pipedrive</span><svg viewBox="0 0 40 12" aria-hidden="true"><path d="M2 6h34m-5-4 5 4-5 4" /></svg><span>To Do</span></div>
+            <p>Pipedrive stays the source of truth. To Do becomes a tidy, read-mostly list you carry around.</p>
+          </div>
+          <div class="direction" role="listitem">
+            <div class="flow"><span>To Do</span><svg viewBox="0 0 40 12" aria-hidden="true"><path d="M2 6h34m-5-4 5 4-5 4" /></svg><span>Pipedrive</span></div>
+            <p>Jot tasks down in To Do or Outlook as they come up, and they land in Pipedrive as activities.</p>
+          </div>
+          <div class="direction is-recommended" role="listitem">
+            <div class="flow"><span>Pipedrive</span><svg viewBox="0 0 40 12" aria-hidden="true"><path d="M7 2 2 6l5 4M2 6h36m-5-4 5 4-5 4" /></svg><span>To Do</span></div>
+            <p>Both ways. Change something on either side and the other catches up. Most people will want this one.</p>
+          </div>
+        </div>
+
+        <div class="types">
+          <div class="types-copy">
+            <h3>Only the activity types you care about.</h3>
+            <p>Not every lunch booking needs to be on your to-do list. Pick the activity types that matter and leave the rest in Pipedrive.</p>
+          </div>
+          <ul class="chips" role="list" aria-label="Example activity type selection">
+            <li class="chip on">Call</li>
+            <li class="chip on">Meeting</li>
+            <li class="chip on">Email</li>
+            <li class="chip on">Deadline</li>
+            <li class="chip">Lunch</li>
+            <li class="chip">Task</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teams -->
+    <section class="section team">
+      <div class="wrap team-inner">
+        <h2>Works for one person, or the whole sales team.</h2>
+        <p>Start with yourself. Add seats when the rest of the team asks how you're keeping on top of things. Each person connects their own Pipedrive and Microsoft accounts and picks their own settings, and you can add or remove people whenever you need to.</p>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="closing">
+      <div class="wrap closing-inner">
+        <h2>Want to know when it's ready?</h2>
+        <form class="notify-form notify-form-dark" data-waitlist novalidate>
+          <label class="visually-hidden" for="closing-email">Work email</label>
+          <input id="closing-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required>
+          <input class="hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="source" value="home">
+          <button class="btn btn-light" type="submit">Get notified</button>
+          <p class="form-note" data-form-message aria-live="polite">One email when we launch. Unsubscribe any time.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span data-current-year>2026</span> ToDoDrive. Made in the UK.</p>
+      <nav aria-label="Footer">
+        <a href="/pricing">Pricing</a>
+        <a href="/faq">Questions</a>
+        <a href="/privacy">Privacy</a>
+        <a href="mailto:support@tododrive.com">support@tododrive.com</a>
+      </nav>
+      <p class="disclaimer">Pipedrive is a trademark of Pipedrive OÜ. Microsoft To Do is a trademark of Microsoft Corporation. ToDoDrive isn't affiliated with either.</p>
+    </div>
+  </footer>
+
+  <script src="/assets/main.js" defer></script>
+</body>
+</html>

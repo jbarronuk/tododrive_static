@@ -1,0 +1,7 @@
+# Old URLs from the previous Laravel site (Cloudflare Pages / Netlify format)
+/contact          /notify    301
+/register         /notify    302
+/login            /notify    302
+/forgot-password  /notify    302
+/dashboard        /notify    302
+/tos              /privacy   302
